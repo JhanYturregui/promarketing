@@ -36,7 +36,7 @@
 
       <tbody>
         @forelse ($notes as $note)
-        <tr class="hover:bg-gray-50 text-center">
+        <tr class="hover:bg-gray-50 text-center" wire:key="note-{{ $note->id }}">
           <td class="p-3 border-b">{{ $note->id }}</td>
           <td class="p-3 border-b">{{ $note->user->name }}</td>
           <td class="p-3 border-b">{{ $note->player->name }}</td>

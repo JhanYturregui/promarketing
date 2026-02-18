@@ -18,9 +18,9 @@ class Index extends Component
   public Collection $notes;
   public Collection $players;
 
-  public ?int $noteId;
-  public ?int $playerId;
-  public string $observation;
+  public ?int $noteId = null;
+  public ?int $playerId = null;
+  public string $observation = '';
 
   public bool $showModal = false;
 
@@ -49,9 +49,9 @@ class Index extends Component
     return view('livewire.note.index', ['notes' => $this->notes, 'players' => $this->players]);
   }
 
-  public function openModal($noteId = null)
+  public function openModal(?int $noteId = null): void
   {
-
+    $this->noteId = $noteId;
 
     if ($noteId) {
       $note = $this->noteService->find($noteId);

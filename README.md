@@ -32,7 +32,20 @@ php artisan migrate
 php artisan db:seed --class=PlayerSeeder
 ```
 
-7. Levantar el proyecto
+7. Generar llave
+
+```
+php artisan key:generate
+```
+
+8. Levantar servidor de vite
+
+```
+npm install
+npm run dev
+```
+
+9. Levantar el proyecto
 
 ```
 php artisan serve
